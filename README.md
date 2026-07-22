@@ -260,5 +260,81 @@ This project helped me understand:
 
 1\. Clone Repository
 
+https://github.com/sneha296/GLS\_PageSpeed\_Audit\_Project.git
+
+
+
+&#x20;2. Open MySQL
+
+
+
+Open MySQL Workbench or MySQL Command Line Client.
+
+
+
+3\. Import Database
+
+
+
+Run the SQL file:
+
+
+
+SOURCE database.sql;
+
+
+
+4\. Execute Queries
+
+
+
+Run the analysis queries from:
+
+
+
+select.sql
+
+
+
+📎 Project Files
+
+
+
+| File | Description |
+
+|---|---|
+
+| database.sql | Complete database structure and inserted data |
+
+| select.sql | SQL analysis queries |
+
+| GLS\_University\_PageSpeed\_Audit\_Model - PageSpeed Audit.pdf | Original PageSpeed audit report |
+
+
+
+\---
+
+
+
+👨‍💻 Author
+
+
+
+\*\*Sneha Mandvani\*\*
+
+
+
+GitHub:
+
+https://github.com/sneha296
+
+
+
+
+
+
+
+⭐ If you found this project useful, feel free to star this repository.
+
 
 
